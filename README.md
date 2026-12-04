@@ -57,12 +57,19 @@ A small animated greeting page made with love.
 ### 📊 GitHub stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=malospav&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malospav&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="languages"/>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="profile details"/>
+  <br/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="repos per language"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="top languages"/>
   <br/>
   <img src="https://streak-stats.demolab.com?user=malospav&theme=tokyonight&hide_border=true" alt="streak"/>
   <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=malospav&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/malospav/malospav/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/malospav/malospav/output/snake-light.svg"/>
+    <img src="https://raw.githubusercontent.com/malospav/malospav/output/snake-dark.svg" width="100%" alt="contribution snake"/>
+  </picture>
 </div>
 
 ---
