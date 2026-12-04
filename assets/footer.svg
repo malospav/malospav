@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" role="img" aria-label="Thank you">
+  <path d="M120,60 H560" stroke="#7D6639" stroke-width="0.8"/><path d="M720,60 H1160" stroke="#7D6639" stroke-width="0.8"/>
+  <path d="M560,60 l6,-6 l6,6 l-6,6 z" fill="#C9A45C"/><path d="M708,60 l6,-6 l6,6 l-6,6 z" fill="#C9A45C"/>
+  
+  <g transform="translate(640,60) rotate(0)">
+    <rect x="-25.0" y="-25.0" width="50" height="50" rx="6.0" fill="#D23A2F"/>
+    <rect x="-21.0" y="-21.0" width="42" height="42" rx="3.5999999999999996" fill="none" stroke="#EDE6DA" stroke-width="1.4" opacity="0.85"/>
+    <text x="0" y="10.0" font-family="'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN','Georgia','Times New Roman',serif" font-size="28.999999999999996" font-weight="700" fill="#EDE6DA" text-anchor="middle">鬼</text>
+  </g>
+  <text x="640" y="122" font-family="'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN','Georgia','Times New Roman',serif" font-size="18" letter-spacing="8" fill="#EDE6DA" text-anchor="middle">ありがとう</text>
+  <text x="640" y="144" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" letter-spacing="5" fill="#9C918A" text-anchor="middle">THANK YOU FOR VISITING</text>
+</svg>

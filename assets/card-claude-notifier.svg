@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="210" viewBox="0 0 620 210" role="img" aria-label="Claude-notifier">
+  
+  <defs>
+    <pattern id="wave-claude-notifier" width="48" height="24" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#C9A45C" stroke-width="0.8">
+        <circle cx="24" cy="24" r="22"/><circle cx="24" cy="24" r="15"/><circle cx="24" cy="24" r="8"/>
+        <circle cx="0" cy="12" r="22"/><circle cx="0" cy="12" r="15"/><circle cx="0" cy="12" r="8"/>
+        <circle cx="48" cy="12" r="22"/><circle cx="48" cy="12" r="15"/><circle cx="48" cy="12" r="8"/>
+      </g>
+    </pattern>
+    <radialGradient id="vig-claude-notifier" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#1A1514"/><stop offset="1" stop-color="#0C0B0B"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="619" height="209" rx="14" fill="url(#vig-claude-notifier)" stroke="#2B2422"/>
+  <rect x="0.5" y="0.5" width="619" height="209" rx="14" fill="url(#wave-claude-notifier)" opacity="0.04"/>
+  <rect x="0" y="34" width="3" height="56" fill="#D23A2F"/>
+  <text x="40" y="48" font-family="'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN','Georgia','Times New Roman',serif" font-size="13" letter-spacing="5" fill="#C9A45C">鈴の精霊 · THE BELL SPIRIT</text>
+  <text x="40" y="84" font-family="'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN','Georgia','Times New Roman',serif" font-size="32" fill="#EDE6DA">Claude-notifier</text>
+  <text x="40" y="116" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#9C918A">Desktop notifications for Claude Code —</text><text x="40" y="140" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#9C918A">know the moment an agent finishes or needs you.</text>
+  <rect x="40" y="164" width="70" height="24" rx="12" fill="none" stroke="#2B2422" stroke-width="1"/><text x="75.0" y="180.5" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" letter-spacing="1" fill="#9C918A" text-anchor="middle">WINDOWS</text><rect x="118" y="164" width="38" height="24" rx="12" fill="none" stroke="#2B2422" stroke-width="1"/><text x="137.0" y="180.5" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" letter-spacing="1" fill="#9C918A" text-anchor="middle">CLI</text><rect x="164" y="164" width="54" height="24" rx="12" fill="none" stroke="#2B2422" stroke-width="1"/><text x="191.0" y="180.5" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="12" letter-spacing="1" fill="#9C918A" text-anchor="middle">HOOKS</text>
+  <circle cx="502" cy="176" r="5" fill="#D23A2F"/>
+  <text x="514" y="181" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#9C918A">PowerShell</text>
+  <g transform="translate(568,44)" fill="none" stroke="#C9A45C" stroke-width="1.4">
+    <circle r="16" stroke="#7D6639"/><path d="M-5,5 L5,-5 M-3,-5 H5 V3"/>
+  </g>
+</svg>
